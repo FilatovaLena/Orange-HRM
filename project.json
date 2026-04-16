@@ -1,0 +1,77 @@
+{
+  "name": "QA.Orange.HRM.Project",
+  "projectId": "28aa6d14-27a2-4c63-b83d-fbd1963f68af",
+  "description": "\r\n\r\n\r\nProject Structure\r\n1. Test Scenarios (Manual → Then Automate)\r\n\r\nLogin Module\r\nValid login\r\nInvalid login\r\nEmpty fields validation\r\n\r\nLead/Customer Module\r\nCreate new record\r\nEdit record\r\nDelete record\r\nSearch/filter\r\n\r\nNegative Scenarios\r\nInvalid data input\r\nRequired fields empty\r\nDuplicate entries\r\n2. Test Cases (Example)\r\n\r\n Test Case: Create New Lead\r\nOpen browser\r\nLogin\r\nNavigate to Leads\r\nClick “New”\r\nFill form\r\nSubmit\r\nValidate success message",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.System.Activities": "[25.10.3]",
+    "UiPath.Testing.Activities": "[25.10.0]",
+    "UiPath.UIAutomation.Activities": "[25.10.30]",
+    "UiPath.UIAutomation.Activities.Design.RecoveryPanel": "[24.10.18]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.180.0",
+  "projectVersion": "1.0.230002007",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession",
+    "robotVersion": "26.0.180"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Tests",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "2e35c560-ca77-4a0b-9167-de9a7cac1c34",
+        "testCaseType": "TestCase",
+        "fileName": "TestCase.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "1c8ffa4f-780e-4c96-9ffa-ccb31aa150ea",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Test Cases\\TC_Login_001.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Test Cases\\TC_Login_001.xaml",
+      "uniqueId": "1c8ffa4f-780e-4c96-9ffa-ccb31aa150ea",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows",
+  "coverageMergeWorkflowPath": "CoverageMergeHelperWorkflow.xaml",
+  "performanceTestingBootloaderPath": "PerformanceTestingBootloaderWorkflow.cs"
+}

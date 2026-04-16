@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Username field",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "C88xB1hs9EameALNRoviRw",
+  "Reference": "jSI9G5OUhUeapp7QABXR6Q/C88xB1hs9EameALNRoviRw",
+  "ParentRef": "jSI9G5OUhUeapp7QABXR6Q/NITi4IqLdUqeYxnNgn90rw",
+  "Created": "2026-04-16T00:40:51.3871233Z",
+  "Updated": "2026-04-16T00:42:27.3254961Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

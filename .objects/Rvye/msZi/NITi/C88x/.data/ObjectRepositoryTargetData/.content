@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Zi7zDGWLLkGGvVbbfR3a7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="opensource-demo.orangehrmlive.com/web/index.php/auth/login" DesignTimeRectangle="534, 598, 485, 45" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="03ddcead-9d46-46a1-a0e4-9e3ff15fac15" ScopeSelectorArgument="&lt;html app='msedge.exe' title='OrangeHRM' /&gt;" SearchSteps="SemanticSelector" SemanticSelectorArgument="The input field to enter the username for login." Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="63b37a1c0ddc7550753e6d73599f0427.jpg" xmlns="">0geFpRMGI4EyCSp90jsaBSw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>QA Orange HRM Project.Core</name>
+    </assembly>
+    <members>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.CoverageMergeHelperWorkflow(System.String,System.Int64,System.Boolean)">
+            <summary>
+            Invokes the CoverageMergeHelperWorkflow.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.CoverageMergeHelperWorkflow(System.String,System.Int64)">
+            <summary>
+            Invokes the CoverageMergeHelperWorkflow.xaml
+            </summary>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.Kill_Process(System.Boolean)">
+            <summary>
+            Invokes the Reusable components/Kill Process.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.Kill_Process">
+            <summary>
+            Invokes the Reusable components/Kill Process.xaml
+            </summary>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.Login(System.Boolean)">
+            <summary>
+            Invokes the Reusable components/Login.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.Login">
+            <summary>
+            Invokes the Reusable components/Login.xaml
+            </summary>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.PerformanceTestingBootloaderWorkflow(System.String,System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Boolean)">
+            <summary>
+            Invokes the PerformanceTestingBootloaderWorkflow.cs
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.PerformanceTestingBootloaderWorkflow(System.String,System.String,System.Collections.Generic.Dictionary{System.String,System.Object})">
+            <summary>
+            Invokes the PerformanceTestingBootloaderWorkflow.cs
+            </summary>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.TC_Login_001(System.Boolean)">
+            <summary>
+            Invokes the Test Cases/TC_Login_001.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.TC_Login_001">
+            <summary>
+            Invokes the Test Cases/TC_Login_001.xaml
+            </summary>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.TestCase(System.Boolean)">
+            <summary>
+            Invokes the TestCase.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:QAOrangeHRMProject.WorkflowRunnerService.TestCase">
+            <summary>
+            Invokes the TestCase.xaml
+            </summary>
+        </member>
+    </members>
+</doc>

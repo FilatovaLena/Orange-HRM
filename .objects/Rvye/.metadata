@@ -1,0 +1,11 @@
+﻿{
+  "Name": "Orange HRM 1",
+  "Type": "App",
+  "Id": "RvyeHR--xkKrmnPwW2jGWw",
+  "Reference": "jSI9G5OUhUeapp7QABXR6Q/RvyeHR--xkKrmnPwW2jGWw",
+  "Created": "2026-04-16T00:39:13.1498311Z",
+  "Updated": "2026-04-16T00:39:13.1498311Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

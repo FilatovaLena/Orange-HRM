@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Dashboad Element",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "y3G07w0l90qRq0SxBCAZnw",
+  "Reference": "jSI9G5OUhUeapp7QABXR6Q/y3G07w0l90qRq0SxBCAZnw",
+  "ParentRef": "jSI9G5OUhUeapp7QABXR6Q/PRJi6-N3yESIKMIvedws4w",
+  "Created": "2026-04-16T01:17:44.3422658Z",
+  "Updated": "2026-04-16T01:19:49.122847Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

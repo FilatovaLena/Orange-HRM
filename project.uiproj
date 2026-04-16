@@ -1,0 +1,6 @@
+{
+  "Name": "QA.Orange.HRM.Project",
+  "ProjectType": "Tests",
+  "Description": "\r\n\r\n\r\nProject Structure\r\n1. Test Scenarios (Manual → Then Automate)\r\n\r\nLogin Module\r\nValid login\r\nInvalid login\r\nEmpty fields validation\r\n\r\nLead/Customer Module\r\nCreate new record\r\nEdit record\r\nDelete record\r\nSearch/filter\r\n\r\nNegative Scenarios\r\nInvalid data input\r\nRequired fields empty\r\nDuplicate entries\r\n2. Test Cases (Example)\r\n\r\n Test Case: Create New Lead\r\nOpen browser\r\nLogin\r\nNavigate to Leads\r\nClick “New”\r\nFill form\r\nSubmit\r\nValidate success message",
+  "MainFile": "Main.xaml"
+}

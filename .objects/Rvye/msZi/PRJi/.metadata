@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Home Screen",
+  "Type": "Screen",
+  "Id": "PRJi6-N3yESIKMIvedws4w",
+  "Reference": "jSI9G5OUhUeapp7QABXR6Q/PRJi6-N3yESIKMIvedws4w",
+  "ParentRef": "jSI9G5OUhUeapp7QABXR6Q/msZiRhhIekOE5rr0ogBP4w",
+  "Created": "2026-04-16T01:16:26.2396547Z",
+  "Updated": "2026-04-16T01:16:45.8480259Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

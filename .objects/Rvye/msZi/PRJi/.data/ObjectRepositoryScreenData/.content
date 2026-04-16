@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="4FGjzieBEECJpzKEUJV4vw" Reference="jSI9G5OUhUeapp7QABXR6Q/PRJi6-N3yESIKMIvedws4w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="1912, -8, 1936, 1048" BrowserType="Edge" ContentHash="VKnp8rINr0uywivmEsH8Lw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGAUExURf///v759eh8Hv77+Prl0/fRsORpAOd5GP/+/f748/3+/fG1f/K0f+yZUOqMPORlAPjZved6GU2xdeZwCQCKL/738TCmYud1Ev328P3y6azbwPCrbvjVtu6fW/779/72777jzd6qbf327yCcUv307edzEOmEK+mAJP7fyZHQrvHu4cTl0v3z6/K2gvO6iPzw5v/8+fz+/fGudPzl0vK5hvzs3uZxC++kY+d5Gfzt4eRnAORoAE6ydxCXR/CoafjWuf77+eRmAPCpbO6iYfzv5Mnm1SeeVN/y6Od+IWS6hO6dViWkX++lY53YuyedU/CmaO6fWv748uNoAPv9+/rjz++jX/bNqfTEmff8+fzu4fXHoPnexgCILvrizeZyDTSmY/jYvOZwCla0fPCqbffTs7Pexe2aUf///////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOlg/doAAABpdFJOU///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////AKA3ZhoAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAC1SURBVChTY8iAg/QMw4yMDAYYN1jKU0hZG0kgSSTe1g9JhaubpliMAkIgPSPVxts3HSYgH5KRrqXoA5YCCdgzpYVmiGYYe/kzgwVYEmUyMljCMjI4AqTBArzOGSDNGRkZLhaRGQwZjOJRUJsy5NhTQCqYzCEK0jMy4hJAAnpsrBA96clmYDNUPITDM9LTMwJ5gozSwdbGslupOenaqfPzwRxmKatq7cgmyA3SCXW6vkBGNMQgAE9PVJG6bC8YAAAAAElFTkSuQmCC" Reference="jSI9G5OUhUeapp7QABXR6Q/PRJi6-N3yESIKMIvedws4w" Selector="&lt;html app='msedge.exe' title='OrangeHRM' /&gt;" Url="https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="2f6312aa6dbfb1dcc765b50d465df35b.jpg" xmlns="">0cajkc1jPrE-mTe0mPbbMCQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
